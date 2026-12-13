@@ -3,8 +3,8 @@
   "id": "anikoto",
   "familyID": "anikoto",
   "name": "AniKoto",
-  "version": "0.3.14",
-  "minimumAppVersion": "2.1.37",
+  "version": "0.4.0",
+  "minimumAppVersion": "2.2.0",
   "contentType": "video",
   "language": "en",
   "contentRating": "unknown",
@@ -28,14 +28,6 @@
     "og.bakayaro.live",
     "*.bakayaro.live"
   ],
-  "alternateOrigins": [
-    {
-      "primary": "anikototv.to",
-      "alternates": [
-        "anikototv.bz"
-      ]
-    }
-  ],
   "capabilities": [
     "discovery",
     "search",
@@ -57,10 +49,10 @@
           "semantic": "popular",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/filter?sort=most_watched&page={page}",
+            "urlTemplate": "https://anikototv.bz/filter?sort=most_watched&page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -82,6 +74,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -112,10 +108,10 @@
           "semantic": "popular",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/filter?sort=score&page={page}",
+            "urlTemplate": "https://anikototv.bz/filter?sort=score&page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -137,6 +133,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -167,10 +167,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/action?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/action?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -192,6 +192,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -222,10 +226,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/adventure?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/adventure?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -247,6 +251,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -277,10 +285,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/comedy?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/comedy?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -302,6 +310,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -332,10 +344,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/fantasy?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/fantasy?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -357,6 +369,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -387,10 +403,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/romance?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/romance?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -412,6 +428,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -442,10 +462,10 @@
           "semantic": "genre",
           "request": {
             "method": "GET",
-            "urlTemplate": "https://anikototv.to/genre/sci-fi?page={page}",
+            "urlTemplate": "https://anikototv.bz/genre/sci-fi?page={page}",
             "headers": {
               "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
+              "Referer": "https://anikototv.bz/"
             }
           },
           "response": {
@@ -467,6 +487,10 @@
                   {
                     "op": "removePrefix",
                     "value": "https://anikototv.to/watch/"
+                  },
+                  {
+                    "op": "removePrefix",
+                    "value": "https://anikototv.bz/watch/"
                   },
                   {
                     "op": "removeSuffix",
@@ -496,10 +520,10 @@
     "search": {
       "request": {
         "method": "GET",
-        "urlTemplate": "https://anikototv.to/filter?keyword={query}&page={page}",
+        "urlTemplate": "https://anikototv.bz/filter?keyword={query}&page={page}",
         "headers": {
           "Accept": "text/html",
-          "Referer": "https://anikototv.to/"
+          "Referer": "https://anikototv.bz/"
         }
       },
       "response": {
@@ -516,6 +540,10 @@
               {
                 "op": "removePrefix",
                 "value": "https://anikototv.to/watch/"
+              },
+              {
+                "op": "removePrefix",
+                "value": "https://anikototv.bz/watch/"
               },
               {
                 "op": "removeSuffix",
@@ -548,10 +576,10 @@
     "details": {
       "request": {
         "method": "GET",
-        "urlTemplate": "https://anikototv.to/watch/{titleID}",
+        "urlTemplate": "https://anikototv.bz/watch/{titleID}",
         "headers": {
           "Accept": "text/html",
-          "Referer": "https://anikototv.to/"
+          "Referer": "https://anikototv.bz/"
         }
       },
       "response": {
@@ -594,11 +622,11 @@
     "episodes": {
       "request": {
         "method": "GET",
-        "urlTemplate": "https://anikototv.to/ajax/episode/list/{sharedID}",
+        "urlTemplate": "https://anikototv.bz/ajax/episode/list/{sharedID}",
         "headers": {
           "Accept": "application/json, text/plain, */*",
           "X-Requested-With": "XMLHttpRequest",
-          "Referer": "https://anikototv.to/"
+          "Referer": "https://anikototv.bz/"
         }
       },
       "response": {
@@ -647,197 +675,171 @@
       }
     },
     "streams": {
-      "variants": [
-        "sub",
-        "dub"
-      ],
-      "finalMediaPolicy": "public-https",
-      "playbackHeaders": {
-        "Referer": "https://anikage.cc/",
-        "Origin": "https://anikage.cc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-      },
-      "steps": [
+      "mirrors": [
         {
-          "request": {
-            "method": "GET",
-            "urlTemplate": "https://anikototv.to/watch/{titleID}",
-            "headers": {
-              "Accept": "text/html",
-              "Referer": "https://anikototv.to/"
-            }
+          "variants": [
+            "sub",
+            "dub"
+          ],
+          "finalMediaPolicy": "public-https",
+          "playbackHeaders": {
+            "Referer": "https://anikage.cc/",
+            "Origin": "https://anikage.cc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
           },
-          "response": {
-            "format": "html"
-          },
-          "extract": {
-            "context": {
-              "title": {
-                "selector": "h1.title",
-                "part": "text",
-                "fallbacks": [
-                  {
+          "steps": [
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikototv.bz/watch/{titleID}",
+                "headers": {
+                  "Accept": "text/html",
+                  "Referer": "https://anikototv.bz/"
+                }
+              },
+              "response": {
+                "format": "html"
+              },
+              "extract": {
+                "context": {
+                  "format": {
+                    "selector": "#w-info .bmeta .meta div:containsOwn(Type:) span",
+                    "part": "text",
+                    "transforms": [
+                      {
+                        "op": "replaceFirst",
+                        "find": "Movie",
+                        "with": "MOVIE"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "Special",
+                        "with": "SPECIAL"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": " Short",
+                        "with": "_SHORT"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "Music",
+                        "with": "MUSIC"
+                      }
+                    ]
+                  },
+                  "year": {
+                    "selector": "#w-info .bmeta .meta div:containsOwn(Aired:) span:matchesOwn(,\\s*\\d\\d\\d\\d|^\\d\\d\\d\\d$)",
+                    "part": "text",
+                    "fallbacks": [
+                      {
+                        "selector": "#w-info .bmeta .meta a[href*=year]",
+                        "part": "text"
+                      }
+                    ],
+                    "transforms": [
+                      {
+                        "op": "replaceFirst",
+                        "find": ",",
+                        "with": "/"
+                      },
+                      {
+                        "op": "lastPathComponent"
+                      },
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  },
+                  "catalogue": {
+                    "selector": "#player[style~=^[^/]*https://s4\\.anilist\\.co/file/anilistcdn/media/anime/banner/[1-9]\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?-[\\w.-]+[\\x22\\x27]?\\);?\\s*$]",
+                    "part": "attr",
+                    "attr": "style",
+                    "optional": true,
+                    "transforms": [
+                      {
+                        "op": "lastPathComponent"
+                      },
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  },
+                  "romaji": {
                     "selector": "h1.title[data-jp]",
                     "part": "attr",
-                    "attr": "data-jp"
+                    "attr": "data-jp",
+                    "fallbacks": [
+                      {
+                        "selector": "h1.title",
+                        "part": "text"
+                      }
+                    ],
+                    "transforms": [
+                      {
+                        "op": "trim"
+                      },
+                      {
+                        "op": "removeSuffix",
+                        "value": " (TV)"
+                      }
+                    ]
                   }
-                ],
-                "transforms": [
-                  {
-                    "op": "trim"
-                  }
-                ]
-              },
-              "format": {
-                "selector": "#w-info .bmeta .meta div:containsOwn(Type:) span",
-                "part": "text",
-                "transforms": [
-                  {
-                    "op": "replaceFirst",
-                    "find": "Movie",
-                    "with": "MOVIE"
-                  },
-                  {
-                    "op": "replaceFirst",
-                    "find": "Special",
-                    "with": "SPECIAL"
-                  },
-                  {
-                    "op": "replaceFirst",
-                    "find": " Short",
-                    "with": "_SHORT"
-                  },
-                  {
-                    "op": "replaceFirst",
-                    "find": "Music",
-                    "with": "MUSIC"
-                  }
-                ]
-              },
-              "year": {
-                "selector": "#w-info .bmeta .meta div:containsOwn(Aired:) span:matchesOwn(,\\s*\\d\\d\\d\\d|^\\d\\d\\d\\d$)",
-                "part": "text",
-                "fallbacks": [
-                  {
-                    "selector": "#w-info .bmeta .meta a[href*=year]",
-                    "part": "text"
-                  }
-                ],
-                "transforms": [
-                  {
-                    "op": "replaceFirst",
-                    "find": ",",
-                    "with": "/"
-                  },
-                  {
-                    "op": "lastPathComponent"
-                  },
-                  {
-                    "op": "firstInteger"
-                  }
-                ]
-              },
-              "catalogue": {
-                "selector": "#player[style~=^[^/]*https://s4\\.anilist\\.co/file/anilistcdn/media/anime/banner/[1-9]\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?-[\\w.-]+[\\x22\\x27]?\\);?\\s*$]",
-                "part": "attr",
-                "attr": "style",
-                "optional": true,
-                "transforms": [
-                  {
-                    "op": "lastPathComponent"
-                  },
-                  {
-                    "op": "firstInteger"
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "request": {
-            "method": "GET",
-            "urlTemplate": "https://anikototv.to/ajax/server/list?servers={episodeID}",
-            "headers": {
-              "Accept": "application/json, text/plain, */*",
-              "X-Requested-With": "XMLHttpRequest",
-              "Referer": "https://anikototv.to/"
-            }
-          },
-          "response": {
-            "format": "json-wrapped-html",
-            "unwrapPath": "result"
-          },
-          "extract": {
-            "context": {
-              "number": {
-                "selector": ".tip b",
-                "part": "text",
-                "transforms": [
-                  {
-                    "op": "firstInteger"
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "request": {
-            "method": "GET",
-            "urlTemplate": "https://anikage.cc/api/media/anime/browse?q={title}&format={format}&yearMin={year}&yearMax={year}&page=1",
-            "headers": {
-              "Accept": "application/json, text/plain, */*",
-              "Referer": "https://anikage.cc/",
-              "Origin": "https://anikage.cc",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-            }
-          },
-          "response": {
-            "format": "json"
-          },
-          "extract": {
-            "select": {
-              "collection": "data",
-              "matches": [
-                {
-                  "paths": [
-                    "anilistId"
-                  ],
-                  "context": "catalogue",
-                  "comparison": "integer"
-                },
-                {
-                  "paths": [
-                    "year"
-                  ],
-                  "context": "year",
-                  "comparison": "integer"
-                },
-                {
-                  "paths": [
-                    "format"
-                  ],
-                  "context": "format",
-                  "comparison": "string"
                 }
-              ],
-              "alternatives": [
-                {
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikototv.bz/ajax/server/list?servers={episodeID}",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "X-Requested-With": "XMLHttpRequest",
+                  "Referer": "https://anikototv.bz/"
+                }
+              },
+              "response": {
+                "format": "json-wrapped-html",
+                "unwrapPath": "result"
+              },
+              "extract": {
+                "context": {
+                  "number": {
+                    "selector": ".tip b",
+                    "part": "text",
+                    "transforms": [
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikage.cc/api/media/anime/browse?q={romaji}&page=1",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "Referer": "https://anikage.cc/",
+                  "Origin": "https://anikage.cc",
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+                }
+              },
+              "response": {
+                "format": "json"
+              },
+              "extract": {
+                "select": {
+                  "collection": "data",
                   "matches": [
                     {
                       "paths": [
-                        "title.romaji",
-                        "title.english",
-                        "title.native"
+                        "anilistId"
                       ],
-                      "context": "title",
-                      "comparison": "normalized-text",
-                      "normalize": [
-                        "strip-parenthesized-year",
-                        "strip-series-prefix",
-                        "season-numerals"
-                      ]
+                      "context": "catalogue",
+                      "comparison": "integer"
                     },
                     {
                       "paths": [
@@ -845,96 +847,483 @@
                       ],
                       "context": "year",
                       "comparison": "integer"
+                    }
+                  ],
+                  "alternatives": [
+                    {
+                      "matches": [
+                        {
+                          "paths": [
+                            "title.romaji",
+                            "title.english",
+                            "title.native"
+                          ],
+                          "context": "romaji",
+                          "comparison": "normalized-text",
+                          "normalize": [
+                            "strip-parenthesized-year",
+                            "strip-series-prefix",
+                            "season-numerals"
+                          ]
+                        },
+                        {
+                          "paths": [
+                            "year"
+                          ],
+                          "context": "year",
+                          "comparison": "integer"
+                        },
+                        {
+                          "paths": [
+                            "format"
+                          ],
+                          "context": "format",
+                          "comparison": "string"
+                        },
+                        {
+                          "paths": [
+                            "anilistId"
+                          ],
+                          "context": "catalogue",
+                          "comparison": "integer",
+                          "optional": true
+                        }
+                      ]
+                    },
+                    {
+                      "matches": [
+                        {
+                          "paths": [
+                            "title.romaji",
+                            "title.english",
+                            "title.native"
+                          ],
+                          "context": "romaji",
+                          "comparison": "normalized-text"
+                        },
+                        {
+                          "paths": [
+                            "year"
+                          ],
+                          "context": "year",
+                          "comparison": "integer"
+                        },
+                        {
+                          "paths": [
+                            "anilistId"
+                          ],
+                          "context": "catalogue",
+                          "comparison": "integer",
+                          "optional": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "context": {
+                  "slug": {
+                    "path": "slug"
+                  }
+                }
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikage.cc/api/media/anime/{slug}/episodes/{number}/sources?provider=koto&lang={variant}&refresh=1",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "Referer": "https://anikage.cc/",
+                  "Origin": "https://anikage.cc",
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+                }
+              },
+              "response": {
+                "format": "json"
+              },
+              "extract": {
+                "collection": "sources[*]",
+                "fields": {
+                  "url": {
+                    "path": "url",
+                    "transforms": [
+                      {
+                        "op": "template",
+                        "value": "https://og.bakayaro.live/{value}",
+                        "encodeValue": false
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "https://og.bakayaro.live/https://",
+                        "with": "https://"
+                      }
+                    ]
+                  },
+                  "qualityLabel": {
+                    "path": "quality"
+                  },
+                  "mediaTypeHint": {
+                    "literal": "hls"
+                  }
+                },
+                "subtitles": {
+                  "collection": "subtitles[*]",
+                  "fields": {
+                    "url": {
+                      "path": "file",
+                      "transforms": [
+                        {
+                          "op": "template",
+                          "value": "https://og.bakayaro.live/{value}",
+                          "encodeValue": false
+                        },
+                        {
+                          "op": "replaceFirst",
+                          "find": "https://og.bakayaro.live/https://",
+                          "with": "https://"
+                        }
+                      ]
+                    },
+                    "label": {
+                      "path": "label"
+                    },
+                    "languageCode": {
+                      "path": "srclang",
+                      "fallbacks": [
+                        {
+                          "path": "language"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "variants": [
+            "sub"
+          ],
+          "finalMediaPolicy": "public-https",
+          "playbackHeaders": {
+            "Referer": "https://anikage.cc/",
+            "Origin": "https://anikage.cc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+          },
+          "steps": [
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikototv.bz/watch/{titleID}",
+                "headers": {
+                  "Accept": "text/html",
+                  "Referer": "https://anikototv.bz/"
+                }
+              },
+              "response": {
+                "format": "html"
+              },
+              "extract": {
+                "context": {
+                  "format": {
+                    "selector": "#w-info .bmeta .meta div:containsOwn(Type:) span",
+                    "part": "text",
+                    "transforms": [
+                      {
+                        "op": "replaceFirst",
+                        "find": "Movie",
+                        "with": "MOVIE"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "Special",
+                        "with": "SPECIAL"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": " Short",
+                        "with": "_SHORT"
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "Music",
+                        "with": "MUSIC"
+                      }
+                    ]
+                  },
+                  "year": {
+                    "selector": "#w-info .bmeta .meta div:containsOwn(Aired:) span:matchesOwn(,\\s*\\d\\d\\d\\d|^\\d\\d\\d\\d$)",
+                    "part": "text",
+                    "fallbacks": [
+                      {
+                        "selector": "#w-info .bmeta .meta a[href*=year]",
+                        "part": "text"
+                      }
+                    ],
+                    "transforms": [
+                      {
+                        "op": "replaceFirst",
+                        "find": ",",
+                        "with": "/"
+                      },
+                      {
+                        "op": "lastPathComponent"
+                      },
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  },
+                  "catalogue": {
+                    "selector": "#player[style~=^[^/]*https://s4\\.anilist\\.co/file/anilistcdn/media/anime/banner/[1-9]\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?\\d?-[\\w.-]+[\\x22\\x27]?\\);?\\s*$]",
+                    "part": "attr",
+                    "attr": "style",
+                    "optional": true,
+                    "transforms": [
+                      {
+                        "op": "lastPathComponent"
+                      },
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  },
+                  "title": {
+                    "selector": "h1.title",
+                    "part": "text",
+                    "fallbacks": [
+                      {
+                        "selector": "h1.title[data-jp]",
+                        "part": "attr",
+                        "attr": "data-jp"
+                      }
+                    ],
+                    "transforms": [
+                      {
+                        "op": "trim"
+                      },
+                      {
+                        "op": "removeSuffix",
+                        "value": " (TV)"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikototv.bz/ajax/server/list?servers={episodeID}",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "X-Requested-With": "XMLHttpRequest",
+                  "Referer": "https://anikototv.bz/"
+                }
+              },
+              "response": {
+                "format": "json-wrapped-html",
+                "unwrapPath": "result"
+              },
+              "extract": {
+                "context": {
+                  "number": {
+                    "selector": ".tip b",
+                    "part": "text",
+                    "transforms": [
+                      {
+                        "op": "firstInteger"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikage.cc/api/media/anime/browse?q={title}&page=1",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "Referer": "https://anikage.cc/",
+                  "Origin": "https://anikage.cc",
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+                }
+              },
+              "response": {
+                "format": "json"
+              },
+              "extract": {
+                "select": {
+                  "collection": "data",
+                  "matches": [
+                    {
+                      "paths": [
+                        "anilistId"
+                      ],
+                      "context": "catalogue",
+                      "comparison": "integer"
                     },
                     {
                       "paths": [
-                        "format"
+                        "year"
                       ],
-                      "context": "format",
-                      "comparison": "string"
+                      "context": "year",
+                      "comparison": "integer"
                     }
-                  ]
-                }
-              ]
-            },
-            "context": {
-              "slug": {
-                "path": "slug"
-              }
-            }
-          }
-        },
-        {
-          "request": {
-            "method": "GET",
-            "urlTemplate": "https://anikage.cc/api/media/anime/{slug}/episodes/{number}/sources?provider=koto&lang={variant}&refresh=1",
-            "headers": {
-              "Accept": "application/json, text/plain, */*",
-              "Referer": "https://anikage.cc/",
-              "Origin": "https://anikage.cc",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-            }
-          },
-          "response": {
-            "format": "json"
-          },
-          "extract": {
-            "collection": "sources[*]",
-            "fields": {
-              "url": {
-                "path": "url",
-                "transforms": [
-                  {
-                    "op": "template",
-                    "value": "https://og.bakayaro.live/{value}",
-                    "encodeValue": false
-                  },
-                  {
-                    "op": "replaceFirst",
-                    "find": "https://og.bakayaro.live/https://",
-                    "with": "https://"
-                  }
-                ]
-              },
-              "qualityLabel": {
-                "path": "quality"
-              },
-              "mediaTypeHint": {
-                "literal": "hls"
-              }
-            },
-            "subtitles": {
-              "collection": "subtitles[*]",
-              "fields": {
-                "url": {
-                  "path": "file",
-                  "transforms": [
+                  ],
+                  "alternatives": [
                     {
-                      "op": "template",
-                      "value": "https://og.bakayaro.live/{value}",
-                      "encodeValue": false
+                      "matches": [
+                        {
+                          "paths": [
+                            "title.romaji",
+                            "title.english",
+                            "title.native"
+                          ],
+                          "context": "title",
+                          "comparison": "normalized-text",
+                          "normalize": [
+                            "strip-parenthesized-year",
+                            "strip-series-prefix",
+                            "season-numerals"
+                          ]
+                        },
+                        {
+                          "paths": [
+                            "year"
+                          ],
+                          "context": "year",
+                          "comparison": "integer"
+                        },
+                        {
+                          "paths": [
+                            "format"
+                          ],
+                          "context": "format",
+                          "comparison": "string"
+                        },
+                        {
+                          "paths": [
+                            "anilistId"
+                          ],
+                          "context": "catalogue",
+                          "comparison": "integer",
+                          "optional": true
+                        }
+                      ]
                     },
                     {
-                      "op": "replaceFirst",
-                      "find": "https://og.bakayaro.live/https://",
-                      "with": "https://"
+                      "matches": [
+                        {
+                          "paths": [
+                            "title.romaji",
+                            "title.english",
+                            "title.native"
+                          ],
+                          "context": "title",
+                          "comparison": "normalized-text"
+                        },
+                        {
+                          "paths": [
+                            "year"
+                          ],
+                          "context": "year",
+                          "comparison": "integer"
+                        },
+                        {
+                          "paths": [
+                            "anilistId"
+                          ],
+                          "context": "catalogue",
+                          "comparison": "integer",
+                          "optional": true
+                        }
+                      ]
                     }
                   ]
                 },
-                "label": {
-                  "path": "label"
+                "context": {
+                  "slug": {
+                    "path": "slug"
+                  }
+                }
+              }
+            },
+            {
+              "request": {
+                "method": "GET",
+                "urlTemplate": "https://anikage.cc/api/media/anime/{slug}/episodes/{number}/sources?provider=koto&lang={variant}&refresh=1",
+                "headers": {
+                  "Accept": "application/json, text/plain, */*",
+                  "Referer": "https://anikage.cc/",
+                  "Origin": "https://anikage.cc",
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+                }
+              },
+              "response": {
+                "format": "json"
+              },
+              "extract": {
+                "collection": "sources[*]",
+                "fields": {
+                  "url": {
+                    "path": "url",
+                    "transforms": [
+                      {
+                        "op": "template",
+                        "value": "https://og.bakayaro.live/{value}",
+                        "encodeValue": false
+                      },
+                      {
+                        "op": "replaceFirst",
+                        "find": "https://og.bakayaro.live/https://",
+                        "with": "https://"
+                      }
+                    ]
+                  },
+                  "qualityLabel": {
+                    "path": "quality"
+                  },
+                  "mediaTypeHint": {
+                    "literal": "hls"
+                  }
                 },
-                "languageCode": {
-                  "path": "srclang",
-                  "fallbacks": [
-                    {
-                      "path": "language"
+                "subtitles": {
+                  "collection": "subtitles[*]",
+                  "fields": {
+                    "url": {
+                      "path": "file",
+                      "transforms": [
+                        {
+                          "op": "template",
+                          "value": "https://og.bakayaro.live/{value}",
+                          "encodeValue": false
+                        },
+                        {
+                          "op": "replaceFirst",
+                          "find": "https://og.bakayaro.live/https://",
+                          "with": "https://"
+                        }
+                      ]
+                    },
+                    "label": {
+                      "path": "label"
+                    },
+                    "languageCode": {
+                      "path": "srclang",
+                      "fallbacks": [
+                        {
+                          "path": "language"
+                        }
+                      ]
                     }
-                  ]
+                  }
                 }
               }
             }
-          }
+          ]
         }
       ]
     }
@@ -944,5 +1333,14 @@
     "alternate-origins-v1",
     "selection-alternatives-v1"
   ],
-  "releaseNotes": "0.3.14 needs Aroki 2.1.37 or newer. It follows AniKoto's move between its two web addresses automatically and keeps saved titles working, and it matches a title to its stream source by the AniList number first, then by title, year and format with safer handling of season numbers, series prefixes and year suffixes, so more titles find a source. A wrong season is never accepted as a match. Search, episode and playback routes and Sub/Dub handling are unchanged. Not yet checked on a device; spoken language not verified."
+  "releaseNotes": "0.4.0 needs Aroki 2.2.0 or newer. More titles find their stream: the title is matched by the AniList number AniKoto publishes, then by name, year and format with safer handling of season numbers, series prefixes and year suffixes, then by exact name and year. A wrong season is never accepted. A name match never overrides a different AniList number. AniKoto's other two addresses are used automatically if the main one cannot be reached, and saved titles keep working. Search, episodes and Sub/Dub handling are unchanged. No new hosts.",
+  "alternateOrigins": [
+    {
+      "primary": "anikototv.bz",
+      "alternates": [
+        "anikoto.cz",
+        "anikototv.to"
+      ]
+    }
+  ]
 }
