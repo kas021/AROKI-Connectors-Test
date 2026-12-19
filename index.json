@@ -9,7 +9,7 @@
       "manifest" : {
         "path" : "connectors\/anikage\/releases\/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd\/connector.json",
         "sha256" : "11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd",
-        "signature" : "Tv5j2KL7jmO4KzHOdAy7L9dUo+6wYzE7i7auNB8mayLFLtYufPLig7GqCbKAeFcz7JCY5woLj8DMBWslUsKuAg=="
+        "signature" : "NsJ17TsvUvpRRRADCttPXO2AFL8gukwHW53MTBe8O0uv7XEjLR\/vqIrOHGXcn0t\/yLouidBsT7sShkBXJL1\/AQ=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AniKage (BETA)",
@@ -27,7 +27,7 @@
       "manifest" : {
         "path" : "connectors\/anikoto\/releases\/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7\/connector.json",
         "sha256" : "8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7",
-        "signature" : "7VN2RF6ISFX1N8UO12KaOAW99uejcAEZQSJbl6V9icPhpB4itxPDUJ2Zd5BNLtL2rxqElhsNIOffJgUSFUJXCQ=="
+        "signature" : "nrDAjEUiOVuviMHqA4wVQUEcW1vPCT9X8wOBMxIc\/RlSSVPFgsfraORuIxo6RjZ3Ei31MP9xP+WCT8f8AiIEDA=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "AniKoto",
@@ -43,16 +43,16 @@
       "id" : "anime-sama-expansion",
       "language" : "fr",
       "manifest" : {
-        "path" : "connectors\/anime-sama-expansion\/releases\/7e3e1259a7548576e30ffbe8525c0517894b4c33ca705d4dbfe408bf57b0f306\/connector.json",
-        "sha256" : "7e3e1259a7548576e30ffbe8525c0517894b4c33ca705d4dbfe408bf57b0f306",
-        "signature" : "K7\/fQG5XE+lPTOrVKd6Fg11mdabIY2JlOKlFyoxzLbiq\/6wkNlQv7gR45qPupVuQFHnU7\/xWaRgwBbOmmkp4Cg=="
+        "path" : "connectors\/anime-sama-expansion\/releases\/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb\/connector.json",
+        "sha256" : "8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb",
+        "signature" : "3dvhq\/IFjDfgC2GlHcD7O1LfkxftC+rWtCCLo8OcBwPlmHW1qeF1PKOm6PTqJp7YZMAItDZy6Z17BbXZC80vCQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Anime-Sama",
-      "releaseNotes" : "0.3.4 repairs playback after Anime-Sama changed how it lists episodes (12 November 2026). What it plays now: Season 1 only, in VOSTFR only (Japanese audio with French subtitles, shown as Sub), through the site's Vidmoly player. Not available in this version: Season 2 and later, films, OAV, specials, \"Kai\" and other edits, and VF (French dub). VF is never played in place of VOSTFR, and a Dub request returns nothing. Searching for a later season (for example \"Saison 2\") still opens the series' Season 1 list, so pick episodes knowing they are Season 1. Shows whose Season 1 page uses special or custom episode numbering show no episodes rather than wrongly numbered ones. Your saved shows still open, but episodes saved in progress with 0.3.3 will not resume: reopen them from the episode list. The site's address is unchanged (anime-sama.to; its other official addresses redirect there). Measured 10 December 2026 on a 20-show French sample: search, episode lists, stream links and the start of the video stream. Not verified: full playback on a device, spoken language, subtitles, and the site's other video players.",
+      "releaseNotes" : "0.3.5 follows Anime-Sama to its new address, anime-sama.tv. Since 13 December 2026 the old address (anime-sama.to) only shows a page saying the site moved, so 0.3.4 found nothing. Nothing else changed. Your saved shows and saved episodes keep working: the site kept the same show and episode IDs. What it plays: Season 1 only, in VOSTFR only (Japanese audio with French subtitles, shown as Sub), through the site's Vidmoly player. Not available: Season 2 and later, films, OAV, specials, \"Kai\" and other edits, and VF (French dub). VF is never played in place of VOSTFR, and a Dub request returns nothing. Searching for a later season (for example \"Saison 2\") still opens the series' Season 1 list, so pick episodes knowing they are Season 1. Shows whose Season 1 page uses special episode numbering show no episodes rather than wrongly numbered ones. Measured 19 December 2026 on 30 French shows: search, episode lists, stream links and the start of the video stream. Not verified: full playback on a device, spoken language, subtitles, and the site's other video players. If the site moves again, this version will stop finding shows until it is updated.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.3.4"
+      "version" : "0.3.5"
     },
     {
       "contentRating" : "unknown",
@@ -63,7 +63,7 @@
       "manifest" : {
         "path" : "connectors\/animegg\/releases\/fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee\/connector.json",
         "sha256" : "fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee",
-        "signature" : "trgk+VXnna8OSEzjZChSRiXw2M\/mM+O0wcLi1fXb6SJ2rPcQNEBZ3NBJshow\/JG5rLHRkGTA7ZfxhNE\/3iIDCQ=="
+        "signature" : "joZFbVqRtHsyavCEb7c6o3YLKxMTBipDHg2Hdc\/my18SBgJIiVy4YkKg4byt4N2twNZv3ZGcM4P43Im8hLDOAQ=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AnimeGG",
@@ -81,7 +81,7 @@
       "manifest" : {
         "path" : "connectors\/animeunity-it\/releases\/f68ddde97b6e9f0f4c26d275e5c63b0402a43d1d957da25fa14d739d571e2ef2\/connector.json",
         "sha256" : "f68ddde97b6e9f0f4c26d275e5c63b0402a43d1d957da25fa14d739d571e2ef2",
-        "signature" : "X8slYJiqYzxjxV4aLIhjww3uaBBNdXRRVt3D8huG1wbzAR07lt77giL4a9cZSEywSjmD94ABiJ0lK9J4nUYcCQ=="
+        "signature" : "dzkuQSsqsOx5LJ2MPvBI5R7XQ3scA6BobpVsVd1iAThJBtyJfgfo1ncFe+G05L6oq3VmJzT1K6C5WLCie0JqAA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeUnity (ITA)",
@@ -99,7 +99,7 @@
       "manifest" : {
         "path" : "connectors\/animeworld-it\/releases\/25c06687530e8181c62ae3e3cc8ddc523ae3b59f0180a10ea5698e02491e2871\/connector.json",
         "sha256" : "25c06687530e8181c62ae3e3cc8ddc523ae3b59f0180a10ea5698e02491e2871",
-        "signature" : "OIH1UJcbUX10q50y+eu4xlWtNxAwOCMpoYhxy3oXW90xnwyPkylEMyNPnT6KIhLQufTc87Nf4DEuE7EaGefBCg=="
+        "signature" : "wbuuTA9whWXjmniQXMgmUDHKv5C7jz\/PQltjdXsxWrl7BHSe6ILU72S768ulrcAQCoxBpwnXuLfueXQXVJboAQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeWorld (SUB ITA)",
@@ -117,7 +117,7 @@
       "manifest" : {
         "path" : "connectors\/anipm\/releases\/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d\/connector.json",
         "sha256" : "49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d",
-        "signature" : "KbTWrKbGXMqrWwIrT4zdtVLOBmQ8RxZWRgR6EKx1TWkdEfIaoD7wH2jeZIUWnECvYBucCLyIhClL6yHI16TsBw=="
+        "signature" : "X49juQk2kD+6MxFRMqnVjaMrSCpKk15YPrUYuYsSsDlkutIiFJuMuzwhlwbzKh+GRifSHAqn8S0HqNfJlRjiBQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AniPM (BETA)",
@@ -135,7 +135,7 @@
       "manifest" : {
         "path" : "connectors\/aniworld-expansion\/releases\/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572\/connector.json",
         "sha256" : "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
-        "signature" : "4lJSn6MvgBzlCCEoVz2b+rN4bcUIAnuxT0jAb4oFTuZRI7Z5EQO+2Oia0v8b9EJv8CFwE2D5UQTKX8X0\/Mo7Dw=="
+        "signature" : "Nudtie9YXsxqiZjJ3kWWM3jVgNwhmUE1Nx2vF7\/GQul7KEJCKMSTtC8F\/7izCT76NEVzw2tdEB\/ol\/bYwGnTBQ=="
       },
       "minimumAppVersion" : "2.0.36",
       "name" : "AniWorld",
@@ -153,7 +153,7 @@
       "manifest" : {
         "path" : "connectors\/kickassanime\/releases\/c5204dc83cf8f7a9cd4a56969400bf1475537b0415b562aa6ff2341958ed6ae3\/connector.json",
         "sha256" : "c5204dc83cf8f7a9cd4a56969400bf1475537b0415b562aa6ff2341958ed6ae3",
-        "signature" : "TaR8HFov+4VzxrkFFxuxLqHJPrb\/JIxEUD\/mKCbLnLJ5Gl1rINSS5qZB0VjVERx8c9YBAaVFrgIlBOdK+BS5AA=="
+        "signature" : "bH2uelX60vOYizAjNWaLTBZ0PgNMRYjMieiuvjqChB5g4\/5xcBgIzUHRGAayIsCiMSHq+6V90xick6pkBworAQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "KickAssAnime",
@@ -171,7 +171,7 @@
       "manifest" : {
         "path" : "connectors\/onepace\/releases\/97c91e3f297dfdf3c39bed23209da241149eabfe98f12d52b23ea69a01fa4238\/connector.json",
         "sha256" : "97c91e3f297dfdf3c39bed23209da241149eabfe98f12d52b23ea69a01fa4238",
-        "signature" : "RsBm7YhpwJ9woHShYdlQVvGwpTNqIN7iN6Yy9Kt5i45GVs6WzVRv8w0ldvTqcetaLUP5fE3Zkm0eKh6d7LB5BQ=="
+        "signature" : "7QBzTyvbkvIn8sz+LD285PBdXRiabNEu7fyFezicR5mS4y2Ze2eqcF8MAYuQP6Cy2ifOWSXQ\/43Uvf0eSnbDAA=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "One Pace",
@@ -189,7 +189,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-direct\/releases\/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981\/connector.json",
         "sha256" : "71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981",
-        "signature" : "JTaKO5zB4o81ul8tjyq4BiWGlLDCa950EB3PPB3AzEdctA6ZaE84lOXMZIzjDPvZK02N1j6WNR67iiedvym8Cg=="
+        "signature" : "EvLDK0IuqCEcELxMv8z3cvmViQQeiEFjfQ7GUo9khmqCjh17PYCWKm3jDam5X1KNxoCzWIa0EfdwZBCwDW9vAw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Flux",
@@ -207,7 +207,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-testing\/releases\/a8f250f5fde24744d451ca8d93e1bcf920b8756935e48212e61bf545db50c6eb\/connector.json",
         "sha256" : "a8f250f5fde24744d451ca8d93e1bcf920b8756935e48212e61bf545db50c6eb",
-        "signature" : "DCnwVbQNpYPcAOMO0XRKxDN8ZbUTetPQlU6\/A2bwmScxg6gSFmKo3xEIfXLfyAU4lnVKiUxH8yY+KJpZuul8CQ=="
+        "signature" : "u7GepNhhrB3j\/CBTQ6XcTagfLgs8frKM6i0gOlIhQUQvZBb5RzyH0K6NunD8ez1yStKDFj6hlJJPcBhFJ7mkAA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Anime",
@@ -218,10 +218,10 @@
     }
   ],
   "enabled" : true,
-  "generatedAt" : 1797165929,
+  "generatedAt" : 1797724475,
   "name" : "AROKI Connectors — TEST",
   "publicKey" : "SkJSFVGqPv3tEf1nTPfAvHnkNU2G8RPolywr0Y0EteM=",
   "repositoryID" : "aroki-connectors-test",
   "schemaVersion" : 1,
-  "signature" : "eI2u2\/Fivnp60yJF2JpEry7QrdbWxh30Dk6Jr\/pi51LQ+HrTY2MAtHW9Dg1t3lxYRQGPtBFAHZbvhFq66lKCAw=="
+  "signature" : "jKpsHPwOS+jfeGBOfN7JQYZ3L8y31XJPmpm0Uv30Jc5KHMuamQxcAR0DMYXOMEBY5q4GPmF++6+UtKmPGxjdDw=="
 }
