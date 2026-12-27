@@ -9,7 +9,7 @@
       "manifest" : {
         "path" : "connectors\/anikage\/releases\/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd\/connector.json",
         "sha256" : "11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd",
-        "signature" : "ed7EXBhTfcIOeSrUxo55gzRQ52VNtF6q7YUD9Wt4CJM8ucxmk+FK691BTVYq0JKf0kZkjUU+8lF\/z7cNj65BDg=="
+        "signature" : "h\/zbqZXJF86V8HJ7CmAzlsUBM6Z8kUXV6Mlxpo48xqvlS8hldb4kybIHy+F1\/\/nmzF7OZ0OXjfybR6V+PSa0Dg=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AniKage (BETA)",
@@ -27,7 +27,7 @@
       "manifest" : {
         "path" : "connectors\/anikoto\/releases\/4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128\/connector.json",
         "sha256" : "4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128",
-        "signature" : "eK6cagwoRJprGFDha8vk2kLhMU\/ETwFnaieuzpV\/JAHETn0BGoL3UNhM\/MvVWSrN53+ty25GERX3hENEqjoXBw=="
+        "signature" : "JZINt5HWD+ULSsxrJ4rBHumS42n+\/1D0l6wMPKcV3AujG\/EuFh7mOFbSVSIRriLvqV8NkH73uuAivLHNNEgiDQ=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "AniKoto",
@@ -45,7 +45,7 @@
       "manifest" : {
         "path" : "connectors\/anime-sama-expansion\/releases\/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb\/connector.json",
         "sha256" : "8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb",
-        "signature" : "i4\/s2EovGBSpuknjOUCmPNlzkzy4Z+AN7UOiWHONw8dnXijRsrckEYVBdySLhzy920G9IYL7rjEHRgeLDKzRAg=="
+        "signature" : "tt13kURXIK6HfWh6g\/qjP5wXvK8ro+FpidMGeenqshiDWZBH2No2xWjvnraKyZstaKToi9abRYKUypnuAb3GBg=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Anime-Sama",
@@ -63,7 +63,7 @@
       "manifest" : {
         "path" : "connectors\/animegg\/releases\/fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee\/connector.json",
         "sha256" : "fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee",
-        "signature" : "ugdZykzjYmMPfOhvNVWrNQBApQS2oxyf2JE\/mFSaBhiu1zbhB3JPWVHwxIeGC5XQ8w4xP1JHsS7cSQVWzb5bAw=="
+        "signature" : "Ivv9J3Bn7GyCWJks9TpPwwLQCdHLSE1jxedoqYMaC0WzRtaKbPguADtVnBtj+HDUOwZGIln+tCyueArJ4LK8Bw=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AnimeGG",
@@ -79,16 +79,16 @@
       "id" : "animeunity-it",
       "language" : "it",
       "manifest" : {
-        "path" : "connectors\/animeunity-it\/releases\/14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49\/connector.json",
-        "sha256" : "14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49",
-        "signature" : "1S4G1VElPS1UVxIGzDdQzZkK5SsKwuEGR09Qhu2OfaaTz6\/\/DYIAiQjmdp+wgxeuiYtF0LEUefIc6BBrtjYzBw=="
+        "path" : "connectors\/animeunity-it\/releases\/b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd\/connector.json",
+        "sha256" : "b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd",
+        "signature" : "GnWU6pgallLygquVkyRLvTAYL9QrvynmA4dyFHPK\/J\/7zEEaDOe\/fc89vQr\/p+olFRBTqF8gcLb7W4scErbSBw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeUnity (ITA)",
-      "releaseNotes" : "0.2.0: adds a Home and Browse catalogue from the site's own archive list (\/api\/archive, the same endpoint search already uses): Più visti, Aggiunti di recente, In corso, Meglio valutati and four genres (Azione, Commedia, Fantasy, Romantico), 30 titles per page. Lists show every show the site has, like search does; Sub or Dub is still chosen per episode. Search, details, episodes and streams are unchanged. The lists were checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.2: AnimeUnity moved from animeunity.cx to animeunity.cv, so the module stopped working. It now uses the new address; nothing else about how shows, episodes or video are found has changed, and saved shows keep working because the site kept its show and episode numbers. AnimeUnity Italian anime catalogue. Sub plays the site's JPN version (Japanese audio, normally with Italian subtitles); Dub plays the site's ITA version (Italian audio). The audio version is picked from the site's own per-episode language list and checked again on the episode page, so a Dub request never returns the Japanese version and a Sub request never returns the Italian dub. Known limit: Dub reads only the first entry of that list, so an episode the site lists as JPN first and ITA second offers no Dub stream although the dub exists. Video is HLS from VixCloud. Checked 10 Dec 2026 with the 2.1.36 engine tool: Naruto played in Sub and Dub; a Japanese-only show offered no Dub and an Italian-only show offered no Sub, as intended; plus a 50-show anime sample. Search uses the site's own titles, so some names are not found. Genres are not shown. Device playback, subtitle presence and spoken language were not verified.",
+      "releaseNotes" : "0.2.1: fixes Dub (Italian audio) on episodes where AnimeUnity lists the Japanese version first and the Italian one second; before, Dub read only the first entry and said no stream was available although the dub was there (e.g. Fire Force 2, Mushoku Tensei 2, Pokemon (2019), checked 27 Dec 2026). Both entries are now checked for Sub and Dub, and the language is still confirmed twice (the site's per-episode list and the episode page): Dub plays only the ITA version, Sub only the JPN version, and an episode with no Italian dub still offers no Dub. Search, lists, details and episodes are unchanged; saved shows keep working. Known limit: the site's search reads a '-' before a word as 'without this word', so a full title like 'Re:Zero -Starting Life in Another World- 2' can miss the show; 'Re:Zero' finds it. Checked with the 2.1.36 and 2.2.0 engine tools, not on a device; spoken language and subtitles were not checked by listening. Earlier: 0.2.0 added Home and Browse lists from the site's archive (Piu visti, Aggiunti di recente, In corso, Meglio valutati, four genres). 0.1.2 followed the move from animeunity.cx to animeunity.cv; show and episode numbers stayed the same. Sub is the site's JPN version (Japanese audio, usually Italian subtitles); Dub is the ITA version (Italian audio). Video is HLS from VixCloud. Genres are not shown.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.2.0"
+      "version" : "0.2.1"
     },
     {
       "contentRating" : "unknown",
@@ -99,7 +99,7 @@
       "manifest" : {
         "path" : "connectors\/animeworld-it\/releases\/6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4\/connector.json",
         "sha256" : "6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4",
-        "signature" : "nETN1sqlmnun+8LIR2ffNXjuutsTjcaVkQ80bhT6dIXy5IOx7i4SgDW5bFd5P1hgEApoWpqGdLqE3MVqdwgqCQ=="
+        "signature" : "Zp8LpHIBly9bRaInzohMaL62CKwa+ftGDF1cE3RpDwnPmYxBFTJi9ldV1r2EIIgORlZ+b\/dmVrxW9Km25iISDQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeWorld (SUB ITA)",
@@ -117,7 +117,7 @@
       "manifest" : {
         "path" : "connectors\/anipm\/releases\/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d\/connector.json",
         "sha256" : "49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d",
-        "signature" : "XGO2zWnBAmgDA4uyqzMWgihQ62Yt5yPCLX62gH6A4jDxkwPjj1qHrk0xXZqB+JrZGKV03dpIjWG7R7Xa3NHdAA=="
+        "signature" : "93gjNOTuKOrSBa3XpQpVRsYkIqacMpP9FzhhGgLtAKLTsj4srpYO5pJufFRe\/ITuqNNOX88YJlCB1IKc2l83CA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AniPM (BETA)",
@@ -135,7 +135,7 @@
       "manifest" : {
         "path" : "connectors\/aniworld-expansion\/releases\/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572\/connector.json",
         "sha256" : "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
-        "signature" : "mx8AyXP4ntvf1r31K8d\/doF8iufVzDM+bazOejg0ZAaxh3\/Xu0f3Z8qD8oDtsGgxnssAJh+o+xue85lOJPaWDQ=="
+        "signature" : "SbsWURs63G+Vu\/TY2+hO9p4ZO9qxpMjsjmGKlvAb0mxGbPlF4CL0ziIADTgEuKS6faNHyNS5UtasWZsK+UadDA=="
       },
       "minimumAppVersion" : "2.0.36",
       "name" : "AniWorld",
@@ -153,7 +153,7 @@
       "manifest" : {
         "path" : "connectors\/kickassanime\/releases\/b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36\/connector.json",
         "sha256" : "b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36",
-        "signature" : "eqWCHyKGl6g3tzWK8ep3E4e6vKez6ONUdllqVrVxSIP9tmk3IzC1LdnUBbNtebJkY3kxh7lYPOPVakTJtvTKDw=="
+        "signature" : "uhAdiSopM3v7zJIAqpAWG8HsSOo4WRHnKo4ZrEiS4r+j1bw35F6SBgdvLnqKvw3UbnYM10yNWMtH0eBkDyvWDA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "KickAssAnime",
@@ -171,7 +171,7 @@
       "manifest" : {
         "path" : "connectors\/onepace\/releases\/2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9\/connector.json",
         "sha256" : "2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9",
-        "signature" : "wXLM\/P8HHXxcvzbJ24ADjpU0ABqKY75KKAtHa3SwtoPIMZg6BC8IUolVo06AjfOBt5AsBOSSNPx0mCF43e7ACg=="
+        "signature" : "KBKK9mbEzex1kPnRoHSNVj9gw\/txPZ9YGcPLyZEUI9F6qcnSpuEBGVBZEn21lUlYAdZ7pYIuOyCjO0\/imqgoDw=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "One Pace",
@@ -189,7 +189,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-direct\/releases\/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981\/connector.json",
         "sha256" : "71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981",
-        "signature" : "aWFfeH5pY4MSjSRN5to9ogbWRvpwqtOYtuGoC6ptzteDUSzU8x4B6sDBoYD91V8CcxgX5KsHNKBBX+fmanWtCA=="
+        "signature" : "X+5k\/v2SZMe+SnYrpbn9CTFZ3AQntj\/ig8MnnaDVxKOc57S86ypTexCNgLAFvjJykx024dkQtImcueo9WzbmCw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Flux",
@@ -207,7 +207,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-testing\/releases\/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094\/connector.json",
         "sha256" : "b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094",
-        "signature" : "IAiAhegIWye1JtEznEJdASnpOxA+u0qQMEe9ex7mRIbdXPQ5eNGNuso4p6CWsx1AyY+j4L0PWfOdJiE52AOGCg=="
+        "signature" : "t2PwtGyzOrYpLFG66cQf\/WrvD9G+whoXOBUUjGJTIqe9ZrlVnoUjAgO4rmr4Pwhu1kSW5t0DdwBis7R5TfSSAQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Anime",
@@ -218,10 +218,10 @@
     }
   ],
   "enabled" : true,
-  "generatedAt" : 1798343212,
+  "generatedAt" : 1798350321,
   "name" : "AROKI Connectors — TEST",
   "publicKey" : "SkJSFVGqPv3tEf1nTPfAvHnkNU2G8RPolywr0Y0EteM=",
   "repositoryID" : "aroki-connectors-test",
   "schemaVersion" : 1,
-  "signature" : "6h7vQ5wErdqilWHjEZTY28GqQ7\/0deKSALBNd7U4n7lvScaSjCoUq8UjOmgGGtkaqptUQu5dN6aag2YyqOStCg=="
+  "signature" : "MVkEF9KsJ73j2US1mnQqMOofJAMhBDlgBpdGf1z\/khJf1AhsxtdejB5i9gYDvz8IvnPnDjQIN0l5txE2Dfu3Cg=="
 }
