@@ -9,7 +9,7 @@
       "manifest" : {
         "path" : "connectors\/anikage\/releases\/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd\/connector.json",
         "sha256" : "11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd",
-        "signature" : "e\/6qrawy4mmnp4dU51mgNEIon1EtIMy4ZhMEJDQ5ObK0D19DUPaow7CLWYpAI2vxCI6Y1uJiFeO\/4FeBlTu9Bg=="
+        "signature" : "ed7EXBhTfcIOeSrUxo55gzRQ52VNtF6q7YUD9Wt4CJM8ucxmk+FK691BTVYq0JKf0kZkjUU+8lF\/z7cNj65BDg=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AniKage (BETA)",
@@ -25,16 +25,16 @@
       "id" : "anikoto",
       "language" : "en",
       "manifest" : {
-        "path" : "connectors\/anikoto\/releases\/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7\/connector.json",
-        "sha256" : "8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7",
-        "signature" : "IvyJ5NJhxECwEXNdatjUJfZEv5iM5ATvnjrJC2SxGNvpoRJ+FI7Xwca8xKAYBKk+3gCDHDihnHTwofSQvxR4CA=="
+        "path" : "connectors\/anikoto\/releases\/4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128\/connector.json",
+        "sha256" : "4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128",
+        "signature" : "eK6cagwoRJprGFDha8vk2kLhMU\/ETwFnaieuzpV\/JAHETn0BGoL3UNhM\/MvVWSrN53+ty25GERX3hENEqjoXBw=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "AniKoto",
-      "releaseNotes" : "0.4.0 needs Aroki 2.2.0 or newer. More titles find their stream: the title is matched by the AniList number AniKoto publishes, then by name, year and format with safer handling of season numbers, series prefixes and year suffixes, then by exact name and year. A wrong season is never accepted. A name match never overrides a different AniList number. AniKoto's other two addresses are used automatically if the main one cannot be reached, and saved titles keep working. Search, episodes and Sub\/Dub handling are unchanged. No new hosts.",
+      "releaseNotes" : "0.4.1 still needs Aroki 2.2.0 or newer. It fixes episodes that said \"No playable Sub stream\" because the usual stream source had nothing for that show (for example Naruto), and new shows whose start year is listed differently on the two sites (for example Huowang, which premiered in December). When the usual source has no stream, AniKoto now tries a second stream server on the same service before giving up. There a show is matched by the AniList number AniKoto publishes plus the year, or by its name and year, or, only when AniKoto publishes no AniList number, by its exact name and the same planned episode count; a different AniList number is never overridden. Sub and Dub stay separate: Dub only plays a stream the service labels Dub, and a show without Dub still reports none. Measured on 27 December 2026: Naruto and Huowang now play in Sub, Naruto also in Dub, and 10 randomly picked AniKoto titles still play. AniKoto's own players were checked and cannot be used, because they hand out the video address only in encrypted form. Not verified: playback on a phone, the spoken language of each stream, and episodes other than the ones tested. Search, episodes and saved titles are unchanged. No new hosts.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.4.0"
+      "version" : "0.4.1"
     },
     {
       "contentRating" : "unknown",
@@ -45,7 +45,7 @@
       "manifest" : {
         "path" : "connectors\/anime-sama-expansion\/releases\/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb\/connector.json",
         "sha256" : "8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb",
-        "signature" : "2LoI\/kVQ\/Yv3jusV7mtKnl2YZg1mNgZuDoQUZvXfiW0W4R6704GDbsqpxhjztYvpdn13BGQRMPOHOXwbLGHwAQ=="
+        "signature" : "i4\/s2EovGBSpuknjOUCmPNlzkzy4Z+AN7UOiWHONw8dnXijRsrckEYVBdySLhzy920G9IYL7rjEHRgeLDKzRAg=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Anime-Sama",
@@ -63,7 +63,7 @@
       "manifest" : {
         "path" : "connectors\/animegg\/releases\/fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee\/connector.json",
         "sha256" : "fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee",
-        "signature" : "O8Se82eMYXfjU9Vg14aUbwgWVDgEybYPbOpqHFRSuGgALIK39hvn4NUPzdAodg7xYkiuS+s+WTM6IvtbJYu3Ag=="
+        "signature" : "ugdZykzjYmMPfOhvNVWrNQBApQS2oxyf2JE\/mFSaBhiu1zbhB3JPWVHwxIeGC5XQ8w4xP1JHsS7cSQVWzb5bAw=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AnimeGG",
@@ -79,16 +79,16 @@
       "id" : "animeunity-it",
       "language" : "it",
       "manifest" : {
-        "path" : "connectors\/animeunity-it\/releases\/f68ddde97b6e9f0f4c26d275e5c63b0402a43d1d957da25fa14d739d571e2ef2\/connector.json",
-        "sha256" : "f68ddde97b6e9f0f4c26d275e5c63b0402a43d1d957da25fa14d739d571e2ef2",
-        "signature" : "P+Ed6CLf6rzQPkHqzHdYQRL5eOvDLIfWJiO+SVMyQ5KzPfwGgH59jmftkYMzV2VISygUUUcDzZrInpRDvCF0AA=="
+        "path" : "connectors\/animeunity-it\/releases\/14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49\/connector.json",
+        "sha256" : "14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49",
+        "signature" : "1S4G1VElPS1UVxIGzDdQzZkK5SsKwuEGR09Qhu2OfaaTz6\/\/DYIAiQjmdp+wgxeuiYtF0LEUefIc6BBrtjYzBw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeUnity (ITA)",
-      "releaseNotes" : "0.1.2: AnimeUnity moved from animeunity.cx to animeunity.cv, so the module stopped working. It now uses the new address; nothing else about how shows, episodes or video are found has changed, and saved shows keep working because the site kept its show and episode numbers. AnimeUnity Italian anime catalogue. Sub plays the site's JPN version (Japanese audio, normally with Italian subtitles); Dub plays the site's ITA version (Italian audio). The audio version is picked from the site's own per-episode language list and checked again on the episode page, so a Dub request never returns the Japanese version and a Sub request never returns the Italian dub. Known limit: Dub reads only the first entry of that list, so an episode the site lists as JPN first and ITA second offers no Dub stream although the dub exists. Video is HLS from VixCloud. Checked 10 Dec 2026 with the 2.1.36 engine tool: Naruto played in Sub and Dub; a Japanese-only show offered no Dub and an Italian-only show offered no Sub, as intended; plus a 50-show anime sample. Search uses the site's own titles, so some names are not found. Genres are not shown. Device playback, subtitle presence and spoken language were not verified.",
+      "releaseNotes" : "0.2.0: adds a Home and Browse catalogue from the site's own archive list (\/api\/archive, the same endpoint search already uses): Più visti, Aggiunti di recente, In corso, Meglio valutati and four genres (Azione, Commedia, Fantasy, Romantico), 30 titles per page. Lists show every show the site has, like search does; Sub or Dub is still chosen per episode. Search, details, episodes and streams are unchanged. The lists were checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.2: AnimeUnity moved from animeunity.cx to animeunity.cv, so the module stopped working. It now uses the new address; nothing else about how shows, episodes or video are found has changed, and saved shows keep working because the site kept its show and episode numbers. AnimeUnity Italian anime catalogue. Sub plays the site's JPN version (Japanese audio, normally with Italian subtitles); Dub plays the site's ITA version (Italian audio). The audio version is picked from the site's own per-episode language list and checked again on the episode page, so a Dub request never returns the Japanese version and a Sub request never returns the Italian dub. Known limit: Dub reads only the first entry of that list, so an episode the site lists as JPN first and ITA second offers no Dub stream although the dub exists. Video is HLS from VixCloud. Checked 10 Dec 2026 with the 2.1.36 engine tool: Naruto played in Sub and Dub; a Japanese-only show offered no Dub and an Italian-only show offered no Sub, as intended; plus a 50-show anime sample. Search uses the site's own titles, so some names are not found. Genres are not shown. Device playback, subtitle presence and spoken language were not verified.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.1.2"
+      "version" : "0.2.0"
     },
     {
       "contentRating" : "unknown",
@@ -97,16 +97,16 @@
       "id" : "animeworld-it",
       "language" : "it",
       "manifest" : {
-        "path" : "connectors\/animeworld-it\/releases\/25c06687530e8181c62ae3e3cc8ddc523ae3b59f0180a10ea5698e02491e2871\/connector.json",
-        "sha256" : "25c06687530e8181c62ae3e3cc8ddc523ae3b59f0180a10ea5698e02491e2871",
-        "signature" : "QzJOaElxJNkPwqeuUNizhh3dSAF9wxr+ntOWbWgdetuApO92D5xsBdbyIcEpRqdcy+ue9Tjn9c6tcVEEFG3WAg=="
+        "path" : "connectors\/animeworld-it\/releases\/6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4\/connector.json",
+        "sha256" : "6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4",
+        "signature" : "nETN1sqlmnun+8LIR2ffNXjuutsTjcaVkQ80bhT6dIXy5IOx7i4SgDW5bFd5P1hgEApoWpqGdLqE3MVqdwgqCQ=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeWorld (SUB ITA)",
-      "releaseNotes" : "0.1.1: no resolver change. Corrects the authorization note: this module was first published on 22 Nov 2026 without the owner's authorization; the owner reviewed it and asked to keep it on 26 Nov 2026 after testing. AnimeWorld entries the site lists as SUB ITA (Japanese audio with Italian subtitles) only. ITA dub entries are a separate site entry and are excluded from search; an ITA page lists no episodes, and Dub requests return no stream. Measured 26 Nov 2026 with the 2.1.36 engine tool: 25 entries sampled from the site's A-Z listing, middle episode; 23 reached a valid video file with the sampled title. The 2 failures were Italian-dub-only entries, which this module excludes by design. The site uses Italian, English or romaji titles, so some names are not found. Device playback, subtitle presence and spoken language were not verified.",
+      "releaseNotes" : "0.2.0: adds a Home and Browse catalogue: eight paged lists from the site's own \/filter page, all Sub only (dub=0, and the same dub\/-ita item exclusion as search): Più visti, Ultime aggiunte, In corso, Meglio valutati and four genres (Azione, Commedia, Fantasy, Romantico). Search, details, episodes and streams are unchanged. Known limit: each list page shows the first 30 of the site's 40 titles. The lists were checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.1: no resolver change. Corrects the authorization note: this module was first published on 22 Nov 2026 without the owner's authorization; the owner reviewed it and asked to keep it on 26 Nov 2026 after testing. AnimeWorld entries the site lists as SUB ITA (Japanese audio with Italian subtitles) only. ITA dub entries are a separate site entry and are excluded from search; an ITA page lists no episodes, and Dub requests return no stream. Measured 26 Nov 2026 with the 2.1.36 engine tool: 25 entries sampled from the site's A-Z listing, middle episode; 23 reached a valid video file with the sampled title. The 2 failures were Italian-dub-only entries, which this module excludes by design. The site uses Italian, English or romaji titles, so some names are not found. Device playback, subtitle presence and spoken language were not verified.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.1.1"
+      "version" : "0.2.0"
     },
     {
       "contentRating" : "unknown",
@@ -117,7 +117,7 @@
       "manifest" : {
         "path" : "connectors\/anipm\/releases\/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d\/connector.json",
         "sha256" : "49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d",
-        "signature" : "3oCctSL2NfH3msvMd4\/KthCgUX+pkfEAsB0VyOtb2tER0+tagDCkf2KN\/9VDh5mXQL5mk3K3aTIzQLhttYyLCw=="
+        "signature" : "XGO2zWnBAmgDA4uyqzMWgihQ62Yt5yPCLX62gH6A4jDxkwPjj1qHrk0xXZqB+JrZGKV03dpIjWG7R7Xa3NHdAA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AniPM (BETA)",
@@ -135,7 +135,7 @@
       "manifest" : {
         "path" : "connectors\/aniworld-expansion\/releases\/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572\/connector.json",
         "sha256" : "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
-        "signature" : "F08Ax4sK4A1fRwn+j3r5XwB3AQJ1XtXg8G+41zpFfQkGzPhjc3feMhIYCAiec7os0dj3o0ThCo5aJ07d3BvOCA=="
+        "signature" : "mx8AyXP4ntvf1r31K8d\/doF8iufVzDM+bazOejg0ZAaxh3\/Xu0f3Z8qD8oDtsGgxnssAJh+o+xue85lOJPaWDQ=="
       },
       "minimumAppVersion" : "2.0.36",
       "name" : "AniWorld",
@@ -151,16 +151,16 @@
       "id" : "kickassanime",
       "language" : "en",
       "manifest" : {
-        "path" : "connectors\/kickassanime\/releases\/69b5b1b72744da68113e9d5c554f81a2fcc58d4d2a5919d44c6ec58b38340695\/connector.json",
-        "sha256" : "69b5b1b72744da68113e9d5c554f81a2fcc58d4d2a5919d44c6ec58b38340695",
-        "signature" : "igdG8EermBp0AEhuoDLwuYCN2eZj8q6XBWvEL0qX4KMsL+pyXGhwy8AJCT54NwjNzcWwnWSimxUwTW8MSuWMCQ=="
+        "path" : "connectors\/kickassanime\/releases\/b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36\/connector.json",
+        "sha256" : "b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36",
+        "signature" : "eqWCHyKGl6g3tzWK8ep3E4e6vKez6ONUdllqVrVxSIP9tmk3IzC1LdnUBbNtebJkY3kxh7lYPOPVakTJtvTKDw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "KickAssAnime",
-      "releaseNotes" : "0.1.3: the site moved from kaa.lt to kaa.al (kaa.lt now redirects there), so the module was blocked. This version points every request at kaa.al; nothing else changed. Show and episode IDs are the same on the new address, so saved shows keep working. Sub only, as before: the site's video carries several audio tracks with Japanese as default, and Aroki 2.1.36 cannot pick a track, so Dub is not offered. Measured 19 Dec 2026 with the 2.1.36 engine tool on the standard 50-title anime sample and 10 random titles from the site's own lists (results in the review). Not verified: playback on a device, which audio track a device plays, and subtitle timing.",
+      "releaseNotes" : "0.2.0: adds a Home and Browse catalogue from the site's own lists: Popular and Recently updated, with the same language filter as search. Includes the 0.1.3 host move to kaa.al. Search, details, episodes and streams are unchanged. Known limit: Recently updated shows 30 of the site's 36 rows per page. Checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.3: KickAssAnime moved from kaa.lt to kaa.al (kaa.lt now answers 301 to kaa.al), so every request was refused by the host allow-list. Host changed; no other resolver change. 0.1.2: no resolver change. Corrects the authorization note: this module was first published on 22 Nov 2026 without the owner's authorization; the owner reviewed it and asked to keep it on 26 Nov 2026 after testing. KickAssAnime source (kaa.al JSON catalogue, krussdomi player). Sub only: the site's HLS master carries several audio tracks (Japanese default plus English and others) and Aroki 2.1.36 cannot choose a track per request, so Dub is not offered. Measured 26 Nov 2026 with the 2.1.36 engine tool: 25 corpus titles, middle episode; 21 reached the HLS playlist and first video segment. The 4 misses were titles the site lists under a different name or has no video for. Not verified: playback on a device, which audio track the device plays, and subtitle timing.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.1.3"
+      "version" : "0.2.0"
     },
     {
       "contentRating" : "unknown",
@@ -169,16 +169,16 @@
       "id" : "onepace",
       "language" : "en",
       "manifest" : {
-        "path" : "connectors\/onepace\/releases\/97c91e3f297dfdf3c39bed23209da241149eabfe98f12d52b23ea69a01fa4238\/connector.json",
-        "sha256" : "97c91e3f297dfdf3c39bed23209da241149eabfe98f12d52b23ea69a01fa4238",
-        "signature" : "AWOZjk7P3mQqwRy4UJsjdEl62i4ja15S1ecI3jTrBv2fGq3wwn+MhZtQxYjRga6vUH4XvuAjRdDw2Ni+cSOdCw=="
+        "path" : "connectors\/onepace\/releases\/2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9\/connector.json",
+        "sha256" : "2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9",
+        "signature" : "wXLM\/P8HHXxcvzbJ24ADjpU0ABqKY75KKAtHa3SwtoPIMZg6BC8IUolVo06AjfOBt5AsBOSSNPx0mCF43e7ACg=="
       },
-      "minimumAppVersion" : "0.1.0",
+      "minimumAppVersion" : "2.2.0",
       "name" : "One Pace",
-      "releaseNotes" : "M25: Consolidates One Pace into a single stable title on discovery and search. Increases concurrency to 4 workers and raises timeout to 30s so all 485+ episodes across all arcs load smoothly.",
+      "releaseNotes" : "2.2.2: One Pace changed its watch page, so 2.2.1 found no episodes. Episodes are now read from the episode cards on onepace.net\/en\/watch (476 episodes on 22 Dec 2026, 227 of them with English Dub). Each play opens that episode's English Sub or English Dub 720p link (onepace.net\/go\/<episode>), which redirects to the Pixeldrain file page; the video is the direct Pixeldrain MP4 file. Torrent links are not used. Dub is offered only on episodes the site lists with an English Dub. Requires Aroki 2.2.0 or newer. Watch progress saved with 2.2.1 does not carry over, because the episode addresses changed. Known limit: onepace.net shows a Cloudflare check on its \/go links when they are opened too often; while that check is shown, playback fails until it clears. Checked on 22 Dec 2026 with the 2.1.36 and 2.2.0 engine tools, not on a device.",
       "releaseTrack" : "stable",
       "status" : "active",
-      "version" : "2.2.1"
+      "version" : "2.2.2"
     },
     {
       "contentRating" : "unknown",
@@ -189,7 +189,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-direct\/releases\/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981\/connector.json",
         "sha256" : "71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981",
-        "signature" : "MqSk2XY79V379vx2OErhm3KUQyrHkAn1iK02n3Is+XzPhiSRo\/0X8FlyB7HHkq2y9ShnXpDJ4lZbwx70nBPIBQ=="
+        "signature" : "aWFfeH5pY4MSjSRN5to9ogbWRvpwqtOYtuGoC6ptzteDUSzU8x4B6sDBoYD91V8CcxgX5KsHNKBBX+fmanWtCA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Flux",
@@ -205,23 +205,23 @@
       "id" : "synthetiq-anime-testing",
       "language" : "en",
       "manifest" : {
-        "path" : "connectors\/synthetiq-anime-testing\/releases\/a8f250f5fde24744d451ca8d93e1bcf920b8756935e48212e61bf545db50c6eb\/connector.json",
-        "sha256" : "a8f250f5fde24744d451ca8d93e1bcf920b8756935e48212e61bf545db50c6eb",
-        "signature" : "gx4VB6xF2S9c0lYdcw1Ig\/mTB3EohKrqb\/IJtN+NFxxgIuRN00ZFbnzY3CbPIxjbzgl3e6adgj0+C4uXAj0JCA=="
+        "path" : "connectors\/synthetiq-anime-testing\/releases\/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094\/connector.json",
+        "sha256" : "b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094",
+        "signature" : "IAiAhegIWye1JtEznEJdASnpOxA+u0qQMEe9ex7mRIbdXPQ5eNGNuso4p6CWsx1AyY+j4L0PWfOdJiE52AOGCg=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Anime",
-      "releaseNotes" : "0.1.4 adds genres, year and status to Home, Browse and search cards so Find a niche can filter this source. Title identity, episode, Sub\/Dub and playback routes are unchanged from 0.1.3. Measured on 15 Nov 2026 on a Mac test run: 49 of 50 sampled titles reached playable video. The Niche screen and spoken language were not checked on a device. Requires Aroki 2.1.36 or newer.",
+      "releaseNotes" : "0.1.5: some episodes returned their video and subtitle addresses with the address prefix written twice, so they did not play. The doubled prefix is now removed. No other change; checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.4 adds genres, year and status to Home, Browse and search cards so Find a niche can filter this source. Title identity, episode, Sub\/Dub and playback routes are unchanged from 0.1.3. Measured on 15 Nov 2026 on a Mac test run: 49 of 50 sampled titles reached playable video. The Niche screen and spoken language were not checked on a device. Requires Aroki 2.1.36 or newer.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.1.4"
+      "version" : "0.1.5"
     }
   ],
   "enabled" : true,
-  "generatedAt" : 1797725851,
+  "generatedAt" : 1798343212,
   "name" : "AROKI Connectors — TEST",
   "publicKey" : "SkJSFVGqPv3tEf1nTPfAvHnkNU2G8RPolywr0Y0EteM=",
   "repositoryID" : "aroki-connectors-test",
   "schemaVersion" : 1,
-  "signature" : "PO19krS0FwiAN4O0LX1xjCbqSnRaoAMiCyLJ2mlrETqoiuPnIMAim0fvHpErKuXDnrVf8TxXi5qlRoE89uZxCg=="
+  "signature" : "6h7vQ5wErdqilWHjEZTY28GqQ7\/0deKSALBNd7U4n7lvScaSjCoUq8UjOmgGGtkaqptUQu5dN6aag2YyqOStCg=="
 }
