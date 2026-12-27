@@ -9,7 +9,7 @@
       "manifest" : {
         "path" : "connectors\/anikage\/releases\/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd\/connector.json",
         "sha256" : "11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd",
-        "signature" : "kCbynVobQ0LGMzOqF7m6JTocJKMezA7lzxPMrIS248VCrgr3vRoZKFtX3viAbnYf0FsN8vkcT4kXOGYPXucVBw=="
+        "signature" : "uqWAKmgIkcICgvjg2yt8W78zNBV9xMNODtCXLFnV8GdqwfE088b4\/NPJGLZP2XM+CLlNpOmaTmp45TL61Gv8Bw=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AniKage (BETA)",
@@ -27,7 +27,7 @@
       "manifest" : {
         "path" : "connectors\/anikoto\/releases\/4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128\/connector.json",
         "sha256" : "4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128",
-        "signature" : "YTHLpHxFAV7v3XSm0BIMzCMPtuXW8jU5HglGauQngS9e0dEFHfF4111f\/RpcYX4plCme7W0D9XWfwXWbNqPIBg=="
+        "signature" : "SsQBiwtijnH3H+mhs6GOi4b+6Oalt79d1QTWJkaRhLvIvn28vXiNh6lgVhm3iX2j1FPo3K2oF8LvTLraDz5nBw=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "AniKoto",
@@ -45,7 +45,7 @@
       "manifest" : {
         "path" : "connectors\/anime-sama-expansion\/releases\/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb\/connector.json",
         "sha256" : "8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb",
-        "signature" : "9mxplXYaUlCrFI8gZJ3DSZ9PCEXu4sz\/q4iWdd1lalXCmkvuLxcZRCRpVJHTUHP8j2BfrKUs9w59GLFmsnLrDQ=="
+        "signature" : "h8sXUSnWBbcVSzM2tCm0EI\/AKREYYEk944O0eJmrIFtr5zfo1jeQLMDRLnWzR14BMQbcpnsX\/PSfvRj1y3CuBg=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Anime-Sama",
@@ -63,7 +63,7 @@
       "manifest" : {
         "path" : "connectors\/animegg\/releases\/aea6bd8c013aff22e31646621fde71705f02afc3422772a0054c449fe2beb489\/connector.json",
         "sha256" : "aea6bd8c013aff22e31646621fde71705f02afc3422772a0054c449fe2beb489",
-        "signature" : "l3JtKBaaS3m4SCrV2dUWvxWJ7aAxKnTovG7x\/2dnf6N9ZpAqyxCMdjL+V7Nawd6nrLB9Vjm64nbFuypAdweHBQ=="
+        "signature" : "Jfddjbwy6NxY\/Wh12PlWcowTiReG4+prxyyPUaYFjU\/uewhKTT6fnxth42FmbftWLYwAp3vUJay2LQobt9lHDw=="
       },
       "minimumAppVersion" : "0.1.0",
       "name" : "AnimeGG",
@@ -81,7 +81,7 @@
       "manifest" : {
         "path" : "connectors\/animeunity-it\/releases\/b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd\/connector.json",
         "sha256" : "b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd",
-        "signature" : "ygvOH\/iLayRZ631Tflk\/BvAkQb5s785LkIGjQ9Rf7YYVUgHLB5PQbg5geXWlgpIR0L4LhwwF7c3Q7\/lgAwHhCQ=="
+        "signature" : "iN9cI7ohiQiLmD4kZ9Uy5xU\/Xw8Vii+AkHA10Ki7NT0GIjRZz7Elqm1TaPM0Ksh0k1EYB07+2rXBYKJpeQ62Cg=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeUnity (ITA)",
@@ -99,7 +99,7 @@
       "manifest" : {
         "path" : "connectors\/animeworld-it\/releases\/6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4\/connector.json",
         "sha256" : "6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4",
-        "signature" : "nN6g2z+8fVNqvgoHkIMXCPYnn5Qxek1eFgMm85+usP2Ck1kx3\/CtwbUy0PWwqQBU7hOZ+LWClIDFzdo\/6i6kBw=="
+        "signature" : "FIChQkGni+IlS7Bp\/wuNhuQ9r6iSCsQ6+ODtUS1fKwp61yYHSUNUPX\/WGlR+VSaqCOnvCrxowBazCvwhn9BFAA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AnimeWorld (SUB ITA)",
@@ -117,7 +117,7 @@
       "manifest" : {
         "path" : "connectors\/anipm\/releases\/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d\/connector.json",
         "sha256" : "49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d",
-        "signature" : "iy9dtlmHQF+bpL3gLnqIZS\/kCawVdvR9sp1nQSa47Nn2oJIM1q4ilbsTyeJji\/lwmkY25pPuNd5PXpk16PZcDQ=="
+        "signature" : "fXdI5JyQhstVGOXeZRGQvzO5+TFOGAfoUXanWkOSGXAF+Wla8Mz5B0msYkkjcNjgkq0BfutZugo0vK8d1NylBw=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "AniPM (BETA)",
@@ -135,7 +135,7 @@
       "manifest" : {
         "path" : "connectors\/aniworld-expansion\/releases\/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572\/connector.json",
         "sha256" : "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
-        "signature" : "aKhVy0X7MWvdyL9QTFJVCrwW4oWHgMqMxqLoG2bEiSpuEF3hkwfY7qEnFPtfgPAQLuB8w5o6F2tB6rbMDgjuDQ=="
+        "signature" : "kHagGbJzgCwMrc2lts0Nlh6kV\/TY1qIGxEx7RMZIIVrkR4geGKvowVBMTBgAwGVmL9D576tj7CnMK0K9srM8BQ=="
       },
       "minimumAppVersion" : "2.0.36",
       "name" : "AniWorld",
@@ -153,7 +153,7 @@
       "manifest" : {
         "path" : "connectors\/kickassanime\/releases\/b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36\/connector.json",
         "sha256" : "b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36",
-        "signature" : "i5wPGd9487KU+MFJZu3it2bql0A8gFxbokTo64ilAg4eQdMc5pulzra5oS66XUflux\/vE+B9v1LrOUxXsFJ1AQ=="
+        "signature" : "fg+QMRBpR7fXiaca5bg0pGuj5oEX8mIUDJtLXAPpBbo8vXN03sb3pYMaIZi3tPzMJC3ycDVRJ6SJlxB0SiT3DA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "KickAssAnime",
@@ -171,7 +171,7 @@
       "manifest" : {
         "path" : "connectors\/onepace\/releases\/2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9\/connector.json",
         "sha256" : "2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9",
-        "signature" : "Dk9tFSOXvFXUdtVXaLCthmIDU9+KRqAfzqvHiQnLd92bf1dwdhNlLw8PpUqXFTWqmUc9xF3YBJv7ItrJnVzkDw=="
+        "signature" : "g\/grI9SBS2Ow6Q1FS16v2hAqTCZ3bwKOg4MFwvKY0sJH4GORPWu9JMZGHVlcVg56Vk1dCjPol\/36AhYCBEhRBA=="
       },
       "minimumAppVersion" : "2.2.0",
       "name" : "One Pace",
@@ -189,7 +189,7 @@
       "manifest" : {
         "path" : "connectors\/synthetiq-anime-direct\/releases\/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981\/connector.json",
         "sha256" : "71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981",
-        "signature" : "+Cl\/EC2N8MPSGpl3krJMZ8chquPMXdFPJjMI+CLpZD5+RN65SjKvu+P9hJcLXPmiwiRIEmYB4bJJYccLsA25CA=="
+        "signature" : "\/QlQL3LyQ3uxjdIYmM+AHXPdz3o9bY+OfrO6eFKV1oNMb3iFPDlPWCsPxub5ZiVpnwBVr8yWTg522YnvjoatCA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Flux",
@@ -205,23 +205,23 @@
       "id" : "synthetiq-anime-testing",
       "language" : "en",
       "manifest" : {
-        "path" : "connectors\/synthetiq-anime-testing\/releases\/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094\/connector.json",
-        "sha256" : "b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094",
-        "signature" : "kiTs+smUndkyMNUMrCo8wpWb4roQ8vTeEXL\/+6\/eHSvaeiViy1fmGr1D3eDRE5PnmDMPvMSTyC9f0CvnWGqbBw=="
+        "path" : "connectors\/synthetiq-anime-testing\/releases\/9a77e3ec68e2e3a5e9dd4a2a95a3a369abefb90c83f64be0c570716a306c1397\/connector.json",
+        "sha256" : "9a77e3ec68e2e3a5e9dd4a2a95a3a369abefb90c83f64be0c570716a306c1397",
+        "signature" : "lEYJP\/sdndT2nNPOot+eHHjrF6M78t+sHQQZguGE3DzsoGM2FeCKwQjPgK\/qA2EXTCA9Amma8p0SNXxWXi68AA=="
       },
       "minimumAppVersion" : "2.1.36",
       "name" : "Synthetiq Anime",
-      "releaseNotes" : "0.1.5: some episodes returned their video and subtitle addresses with the address prefix written twice, so they did not play. The doubled prefix is now removed. No other change; checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.4 adds genres, year and status to Home, Browse and search cards so Find a niche can filter this source. Title identity, episode, Sub\/Dub and playback routes are unchanged from 0.1.3. Measured on 15 Nov 2026 on a Mac test run: 49 of 50 sampled titles reached playable video. The Niche screen and spoken language were not checked on a device. Requires Aroki 2.1.36 or newer.",
+      "releaseNotes" : "0.1.6: AniKage stopped listing its main video server for some older shows (Naruto was the confirmed case), so those episodes found no video. If the main server has nothing, the module now tries AniKage's second server (\"ken\"), which keeps Sub and Dub as separate videos. Shows that already played use the same route as before. Measured on 27 Dec 2026 with the engine tool on a Mac, not on a device; spoken language was not listened to. Previous notes: 0.1.5 removed a doubled address prefix. 0.1.4 added genres, year and status to cards. Requires Aroki 2.1.36 or newer.",
       "releaseTrack" : "beta",
       "status" : "active",
-      "version" : "0.1.5"
+      "version" : "0.1.6"
     }
   ],
   "enabled" : true,
-  "generatedAt" : 1798351303,
+  "generatedAt" : 1798353127,
   "name" : "AROKI Connectors — TEST",
   "publicKey" : "SkJSFVGqPv3tEf1nTPfAvHnkNU2G8RPolywr0Y0EteM=",
   "repositoryID" : "aroki-connectors-test",
   "schemaVersion" : 1,
-  "signature" : "Ll2pE24okTeLhNiP59vHeWUfGD8WCiWuRUNf8LnB8JufP27PPyvygGhCMX+iIh70JNRXviGkmQrD2UymX1P3Aw=="
+  "signature" : "505xDwxmvZ4yYuv5UzWQk8lr\/geEtb8xcdyNsE6PYcq4nWMuIbFaHiCig8KEpHvgmMlCGmEEzQgUDUh32YCTBA=="
 }
